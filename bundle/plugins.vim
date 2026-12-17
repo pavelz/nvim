@@ -152,7 +152,8 @@ call plug#begin('~/.config/nvim/bundle')
     "\ 'do': 'bash install.sh',
     "\ }
 
-
+" Its Jai!
+  Plug 'rluba/jai.vim'
 
   if filereadable(expand("~/.vimrc.bundles"))
     source ~/.vimrc.bundles
